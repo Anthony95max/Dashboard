@@ -1,0 +1,298 @@
+body {
+  background-color: lightgray;
+  color: black;
+}
+
+.header {
+  text-align: right;
+  font-family: serif;
+  margin-top: 6rem;
+  margin-right: 40%;
+}
+
+.sentence {
+  text-align: right;
+  color: rgb(46, 45, 45);
+  margin-right: 24.9%;
+}
+
+.contd {
+  text-align: right;
+  color: rgb(46, 45, 45);
+  margin-right: 23.9%;
+  margin-top: -1%;
+}
+
+.end {
+  text-align: right;
+  color: rgb(46, 45, 45);
+  margin-right: 27.7%;
+  margin-top: -1%;
+}
+
+.fa-circle-info {
+  margin-left: -39%;
+  position: absolute;
+  top: 34.5%;
+  color: rgb(46, 45, 45);
+}
+
+.end-date {
+  text-align: right;
+  margin-top: 2%;
+  margin-right: 33.4%;
+  color: rgb(46, 45, 45);
+}
+
+/* Different sizes for each input */
+
+input {
+  width: 40%;
+  height: 4vh;
+  padding: 5px;
+  background-color: rgb(185, 185, 185);
+  box-shadow: 0 2px 5px gray;
+  border: none;
+  border-radius: 0.5rem;
+  margin-left: 40%;
+}
+
+.colored-placeholder::placeholder {
+  color: rgb(46, 45, 45);
+  /* Change the color of the placeholder text */
+}
+
+.search-box-medium {
+  width: 17%;
+  height: 3vh;
+  padding: 10px;
+  background-color: white;
+  box-shadow: 0 2px 5px gray;
+  border: none;
+  border-radius: 0.5rem;
+  margin-left: 62.3%;
+  margin-top: -2%;
+}
+
+.fa-calendar {
+  position: absolute;
+  left: 78%;
+  color: gray;
+}
+
+.search-box-small {
+  width: 17%;
+  height: 3vh;
+  padding: 10px;
+  background-color: white;
+  box-shadow: 0 2px 5px gray;
+  border: none;
+  border-radius: 0.5rem;
+  margin-left: 39.5%;
+  position: absolute;
+  top: 46.5%;
+}
+
+.start {
+  margin-left: 40%;
+  margin-top: -4.8%;
+  color: rgb(46, 45, 45);
+}
+
+.fa-calendar-minus {
+  position: absolute;
+  top: 48%;
+  left: 56.5%;
+  color: gray;
+}
+
+.storage-container {
+  width: 38.5%;
+  height: 9vh;
+  padding: 15px;
+  background-color: white;
+  box-shadow: 0 2px 5px gray;
+  border: none;
+  border-radius: 0.5rem;
+  position: absolute;
+  top: 55%;
+  left: 40%;
+}
+
+.fa-cloud-arrow-up {
+  position: absolute;
+  top: 15%;
+  left: 49%;
+  color: gray;
+}
+
+.upload {
+  text-align: center;
+  font-weight: bold;
+}
+
+.drag {
+  text-align: center;
+  color: gray;
+  font-weight: bold;
+  margin-top: -1%;
+}
+
+.continue {
+  position: absolute;
+  top: 71%;
+  left: 40%;
+  width: 40.8%;
+  padding: 5px;
+  border-radius: 0.5rem;
+  border: none;
+  background-color: rgb(1, 31, 1);
+  color: white;
+}
+
+.return {
+  position: absolute;
+  top: 76%;
+  left: 40%;
+  width: 40.8%;
+  padding: 5px;
+  border-radius: 0.5rem;
+  border: none;
+  background-color: rgb(185, 185, 185);
+  color: black;
+  font-weight: bold;
+}
+
+.fa-lock {
+  position: absolute;
+  top: 82%;
+  left: 45%;
+}
+
+.safety {
+  position: absolute;
+  top: 79.5%;
+  left: 47%;
+  color: rgb(46, 45, 45);
+  font-family: serif;
+  font-weight: bold;
+}
+
+.fa-ellipsis {
+  position: absolute;
+  top: 93%;
+  left: 60%;
+}
+
+.left-sidebar-container {
+  position: absolute;
+  width: 27%;
+  height: 95vh;
+  padding: 10px;
+  background-color: rgb(1, 31, 1);
+  color: white;
+  box-shadow: 0 2px 5px gray;
+  top: 1%;
+  border-radius: 0.5rem;
+}
+
+.fa-circle-check {
+  margin-left: 5%;
+  margin-top: 8.5%;
+  color: gray;
+}
+
+.id {
+  position: absolute;
+  left: 15%;
+  top: 12.3%;
+}
+
+.info {
+  position: absolute;
+  left: 15%;
+  top: 16%;
+  color: gray;
+}
+
+.bus-info {
+  position: absolute;
+  left: 15%;
+  top: 21.5%;
+}
+
+.bus-bio {
+  position: absolute;
+  left: 15%;
+  top: 25%;
+  color: gray;
+}
+
+.tax {
+  position: absolute;
+  left: 15%;
+  top: 30.5%;
+}
+
+.tax-info {
+  position: absolute;
+  left: 15%;
+  top: 33.5%;
+  color: gray;
+}
+
+.covid {
+  position: absolute;
+  left: 15%;
+  top: 39.5%;
+  font-family: serif;
+}
+
+.impact {
+  position: absolute;
+  left: 15%;
+  top: 42.5%;
+  font-family: serif;
+  color: gray;
+}
+
+.expenses {
+  position: absolute;
+  left: 15%;
+  top: 49%;
+}
+
+.docs {
+  position: absolute;
+  left: 15%;
+  top: 52%;
+  color: gray;
+}
+
+.icon-container {
+  display: flex;
+  flex-direction: column; /* Stack icons vertically */
+  gap: 10px; /* Space between icons */
+}
+
+.white-icon {
+  color: white; /* Specific color for this icon */
+}
+
+.fa-arrow-left {
+  position: absolute;
+  left: 7.5%;
+  top: 95%;
+}
+
+.go-back {
+  position: absolute;
+  left: 15%;
+  top: 92.5%;
+}
+
+.help {
+  position: absolute;
+  left: 75%;
+  top: 92.5%;
+}
